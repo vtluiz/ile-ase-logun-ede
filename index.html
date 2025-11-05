@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ilê Asé Ty Logun Edé - Home</title>
+  <link rel="icon" href="image.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="image.png" alt="Logo" style="height:40px">
+      <h1>Ilê Asé Ty Logun Edé</h1>
+    </div>
+    <button class="menu-hamburguer" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="dp-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="event.html">Eventos</a></li>
+        <li><a href="depoimentos.html">Depoimentos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="w3-main w3-content w3-padding">
+        <!-- Página Quem Somos -->
+        <section id="quem-somos" class="page">
+            <h2>Nossa História e Tradição</h2>
+            
+            <article class="historia">
+                <img width="400" heigth="250" src="image04.png" alt="Fundadores do Ilê" loading="lazy">
+                <div class="texto-historia">
+                    <p> *EXEMPLO* O Ilê Asé Ty Logun Edé foi fundado em 1990 por Pai Everson ty Logun Edé, com o propósito de manter viva a tradição afro-brasileira e oferecer um espaço sagrado para o culto aos orixás.</p>
+                    <a href="sobre.html"><button>mais sobre</button></a>
+                    <h3>Nossa Linha Espiritual</h3>
+                    <ul class="lista-tradicao">
+                        <li><i class="fas fa-leaf"></i> Tradição Ketu</li>
+                        <li><i class="fas fa-hands-praying"></i> Culto aos Orixás</li>
+                        <li><i class="fas fa-people-group"></i> Comunidade acolhedora</li>
+                    </ul>
+                </div>
+            </article>
+
+    <section class="bloco">
+      <div class="alerta">
+        <i class="fas fa-calendar-alt"></i>
+        <div>
+          <h2>Próximo Evento</h2>
+          <p>Festa anual de Logun Edé - 27 de Junho de 2025</p>
+          <a href="event.html" class="btn">Ver Eventos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+
+<footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contato Rápido</h3>
+                <a href="https://wa.me/5548996370393"><i class="fab fa-whatsapp"></i> (48) 99637-0393</a>
+                <a href="mailto:contato@ilelogunede.com.br"><i class="fas fa-envelope"></i> contato@ilelogunede.com.br</a>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Redes Sociais</h3>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/ileasetylogunede/"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Ilê Asé Ty Logun Edé - Todos os direitos reservados</p>
+        </div>
+    </footer>
+
+  <script>
+    const menuBtn = document.querySelector('.menu-hamburguer');
+    const navMenu = document.querySelector('.dp-menu');
+
+    menuBtn.addEventListener('click', () => {
+      navMenu.classList.toggle('ativo');
+      menuBtn.classList.toggle('ativo');
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

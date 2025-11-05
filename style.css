@@ -1,0 +1,558 @@
+:root {
+    --oxossi-green: #2e8b57;
+    --logun-blue: #1e6f8c;
+    --oya-red: #8b0000;
+    --oxum-gold: #daa520;
+    --white: #f8f8f8;
+    --black: #1a1a1a;
+    --text-color: #333;
+    --fundo-claro: var(--white);
+    --branco: var(--white);
+    --texto-principal: var(--text-color);
+    --texto-secundario: #424242;
+    --verde-orixa: var(--oxossi-green);
+    --azul-orixa: var(--logun-blue);
+    --vermelho-orixa: var(--oya-red);
+    --dourado-orixa: var(--oxum-gold);
+    --dourado-destaque: var(--oxum-gold);
+    --marrom-terroso: var(--oxossi-green);
+    --azul-espiritual: var(--logun-blue);
+    --hover-vibrante: var(--oxossi-green);
+    --sombra: rgba(0,0,0,0.08);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding-top: 80px;
+    background: var(--fundo-claro);
+    color: var(--texto-principal);
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+header {
+    background: linear-gradient(135deg, var(--azul-espiritual), var(--dourado-destaque));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    color: var(--branco);
+    box-shadow: 0 2px 10px var(--sombra);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-container img {
+    height: 36px;
+    width: 36px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2.5px solid var(--dourado-destaque);
+    background: linear-gradient(135deg, #fffbe6 60%, #ffe066 100%);
+    box-shadow: 0 2px 10px #ffd70055, 0 0 0 4px #fffbe6;
+    margin-right: 10px;
+    padding: 3px;
+    /* Pequeno efeito de brilho para ilustrar destaque */
+    position: relative;
+}
+.logo-container img::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 8px;
+    height: 8px;
+    background: #fffde7cc;
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.menu-hamburguer {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-hamburguer span {
+    width: 30px;
+    height: 3px;
+    background: var(--branco);
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.dp-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.dp-menu a {
+    text-decoration: none;
+    color: var(--branco);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.dp-menu a:hover {
+    color: var(--dourado-destaque);
+}
+
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.page {
+    margin-bottom: 2rem;
+}
+
+.historia {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.historia img {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px var(--sombra);
+}
+
+.texto-historia {
+    flex: 1;
+    min-width: 250px;
+}
+
+.texto-historia p {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+.texto-historia h3 {
+    margin-bottom: 0.5rem;
+    color: var(--azul-espiritual);
+}
+
+.lista-tradicao {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.lista-tradicao li {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.lista-tradicao i {
+    color: var(--verde-orixa);
+}
+
+.bloco {
+    background: var(--branco);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 5px 15px var(--sombra);
+    border: 1px solid rgba(0,0,0,0.08);
+}
+
+.bloco h2 {
+    color: var(--azul-espiritual);
+    font-family: 'Merriweather', serif;
+    margin-top: 0;
+}
+
+.alerta {
+    background: #e3e6fa; /* Azul claro suave, menos chamativo que o vermelho */
+    color: var(--texto-principal);
+    padding: 1.5rem;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-left: 6px solid var(--azul-espiritual); /* Destaque sutil */
+}
+
+.alerta i {
+    font-size: 2rem;
+    color: var(--azul-espiritual);
+}
+
+.btn, .alerta .btn {
+    display: inline-block;
+    background: var(--dourado-destaque);
+    color: var(--texto-principal);
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+    margin-top: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover, .alerta .btn:hover {
+    background: var(--hover-vibrante);
+    color: var(--branco);
+    transform: translateY(-2px);
+}
+
+footer {
+    background: linear-gradient(135deg, var(--azul-espiritual), var(--dourado-destaque));
+    color: var(--branco);
+    padding: 2rem 1rem;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.footer-section {
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a {
+    display: block;
+    color: var(--branco);
+    text-decoration: none;
+    margin-bottom: 0.5rem;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: var(--dourado-destaque);
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-start;
+}
+
+.social-icons a i {
+    font-size: 1.5rem;
+}
+
+.footer-bottom {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+}
+
+footer i {
+    margin: 0 5px;
+    color: var(--dourado-destaque);
+}
+
+/* Efeitos de animação */
+.parallax {
+    transition: transform 0.3s ease-out;
+}
+
+.animar-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animar-scroll.aparecer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Transição entre páginas */
+body {
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Grade dos cards dos orixás */
+.orixas-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    justify-items: center;
+    margin-bottom: 2rem;
+}
+
+/* Card decorado */
+.orixa-card {
+    background: #fffdfd;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px #000000c9;
+    transition: transform 0.35s, box-shadow 0.35s, filter 0.3s;
+    width: 280px;
+    min-width: 180px;
+    max-width: 95vw;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #dad8cd94;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Imagem centralizada e retangular */
+.orixa-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 0;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+    background: #ffffff;
+    transition: box-shadow 0.3s, filter 0.3s;
+    z-index: 2;
+}
+
+/* Efeito decorativo ao passar o mouse */
+.orixa-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 36px #51d4b881, 0 2px 12px #000000ab;
+    filter: brightness(1.07) saturate(1.13);
+    border-color: #b4c7c5d3;
+}
+.orixa-card:hover img {
+    filter: brightness(1.08) saturate(1.1);
+}
+
+/* Efeito de brilho animado JS */
+.orixa-card.glow {
+    box-shadow: 0 0 24px 8px #0059ff, 0 12px 36px #2d5db6c2, 0 2px 12px #1e3a5c22;
+    border-color: #0059ff;
+    animation: glowCard 0.7s;
+}
+@keyframes glowCard {
+    0% { box-shadow: 0 0 0 0 #ffd70000; }
+    60% { box-shadow: 0 0 32px 16px #0290e2cc; }
+    100% { box-shadow: 0 0 24px 8px #0290e2cc; }
+}
+
+/* Título decorado */
+.orixa-card h3 {
+    color: #0059ff;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px #ffd70022;
+}
+
+/* Atributos */
+.orixa-attributes {
+    margin: 12px 0 18px 0;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.orixa-attributes span {
+    background: #eaf6fa;
+    color: #124c92;
+    border-radius: 12px;
+    padding: 6px 12px;
+    font-size: 0.98em;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    box-shadow: 0 1px 4px #ffd70022;
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 900px) {
+    .footer-content {
+        flex-direction: column;
+        gap: 1.5rem;
+        align-items: center;
+    }
+    .historia {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    .orixas-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .menu-hamburguer {
+        display: flex;
+    }
+    .dp-menu {
+        display: none;
+        position: absolute;
+        top: 100%;         /* Abre logo abaixo do header */
+        left: 0;
+        right: 0;
+        width: 100vw;
+        background: linear-gradient(180deg, var(--azul-espiritual), var(--dourado-destaque));
+        flex-direction: column;
+        z-index: 2000;
+        border-radius: 0 0 12px 12px;
+        box-shadow: 0 4px 16px #0002;
+    }
+    .dp-menu.ativo {
+        display: flex;
+    }
+    .dp-menu ul {
+        flex-direction: column;
+        gap: 0;
+        padding: 1rem;
+        margin: 0;
+        width: 100%;
+    }
+    .dp-menu a {
+        padding: 0.8rem 1rem;
+        display: block;
+    }
+}
+@media (max-width: 600px) {
+    .orixas-grid {
+        grid-template-columns: 1fr;
+    }
+    .orixa-card {
+        width: 98vw;
+        min-width: unset;
+    }
+}
+
+/* ====== NOVAS REGRAS PARA LOGO E MENU HAMBURGUER ====== */
+.logo-container h1 {
+    font-size: 1.5rem; /* Tamanho base para desktop */
+    margin: 0;
+    transition: font-size 0.3s ease;
+    white-space: nowrap; /* Impede que o texto quebre em duas linhas */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 200px; /* Limite para dispositivos pequenos */
+}
+
+@media (max-width: 768px) {
+    .logo-container h1 {
+        font-size: 1.2rem; /* Reduzido para tablets */
+        max-width: 160px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-container h1 {
+        font-size: 1rem; /* Tamanho ideal para mobile */
+        max-width: 120px;
+    }
+    
+    header {
+        padding: 1rem; /* Reduz o padding no mobile */
+    }
+    
+    .menu-hamburguer {
+        padding: 0.5rem; /* Mais espaço para toque */
+    }
+}
+
+/* Ajustes adicionais para o menu hamburguer */
+.menu-hamburguer {
+    padding: 0.75rem;
+    z-index: 1001; /* Garante que fique acima do menu */
+}
+
+.menu-hamburguer span {
+    background-color: var(--branco); /* Altera para branco */
+    transition: all 0.3s ease;
+}
+
+.menu-hamburguer.ativo span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-hamburguer.ativo span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-hamburguer.ativo span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+/* ====== FIM DAS NOVAS REGRAS ====== */
+
+/* ===== DECORAÇÃO DOS LINKS DO FOOTER ===== */
+footer a {
+    color: var(--dourado-destaque);
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    transition: color 0.3s, text-shadow 0.3s;
+    padding: 2px 0;
+}
+
+footer a::after {
+    content: '';
+    display: block;
+    height: 2px;
+    width: 0;
+    background: linear-gradient(90deg, var(--dourado-destaque), var(--azul-espiritual));
+    transition: width 0.3s;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    border-radius: 2px;
+}
+
+footer a:hover,
+footer a:focus {
+    color: var(--azul-espiritual);
+    text-shadow: 0 2px 8px #ffd70055;
+}
+
+footer a:hover::after,
+footer a:focus::after {
+    width: 100%;
+}
+
+/* Para ícones sociais no footer */
+footer .social-icons a i {
+    color: var(--dourado-destaque);
+    transition: color 0.3s, filter 0.3s;
+    filter: drop-shadow(0 2px 8px #ffd70055);
+}
+
+footer .social-icons a:hover i {
+    color: var(--azul-espiritual);
+    filter: drop-shadow(0 2px 8px #1e6f8c88);
+}
+
+/* ===== FIM DA DECORAÇÃO DOS LINKS DO FOOTER ===== */

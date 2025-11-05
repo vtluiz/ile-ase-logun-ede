@@ -1,0 +1,197 @@
+:root {
+        --fundo-claro: #F5F5F5;
+        --branco--oxala: #ffffff;
+        --texto-principal: #23233a;
+        --texto-secundario: #424242;
+        --verde-oxossi: #2e8b57;
+        --azul-logun-edé: #32c3f8;
+        --vermelho-omolu: #723e20;
+        -azul-iemanja: #0099ff;      /* Rosa vibrante para Iemanjá */
+        -vermelho-exu: #FF1744;     /* Vermelho rosado para Oxum */
+        -rosa-oya: #F06292;         /* Rosa claro para Oxum */
+        --dourado-oxum: #daa520;
+        --dourado-logun-edé: #FFD600;
+        --marrom-terroso-xango: #5D4037;
+        --azul-ogum: #1a237e;
+        --sombra: rgba(0,0,0,0.1);
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding-top: 80px;
+      background: var(--fundo-claro);
+      color: var(--texto-principal);
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--azul-espiritual), #000);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      color: var(--branco);
+      box-shadow: 0 2px 10px var(--sombra);
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-container h1 {
+      font-size: 1.5rem;
+    }
+
+    .menu-hamburguer {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .menu-hamburguer span {
+      width: 30px;
+      height: 3px;
+      background: var(--branco);
+      border-radius: 2px;
+      transition: 0.3s;
+    }
+
+    .dp-menu ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .dp-menu a {
+      text-decoration: none;
+      color: var(--branco);
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .dp-menu a:hover {
+      color: var(--rosa-iemanja);
+    }
+
+    main {
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .bloco {
+      background: var(--branco);
+      border-radius: 15px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 5px 15px var(--sombra);
+      border: 1px solid rgba(0,0,0,0.1);
+    }
+
+    .bloco h2 {
+      color: var(--vermelho-oxum);
+      font-family: 'Merriweather', serif;
+      margin-top: 0;
+      text-align: center;
+    }
+
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 */
+      height: 0;
+      overflow: hidden;
+      margin: 2rem 0;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px var(--sombra);
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .depoimento-texto {
+      font-style: italic;
+      color: var(--texto-secundario);
+      line-height: 1.6;
+      padding: 1rem;
+      border-left: 3px solid var(--rosa-oxum);
+      background: rgba(240, 98, 146, 0.05); /* Rosa claro em transparência */
+      margin: 1rem 0;
+    }
+
+    footer {
+      background: linear-gradient(135deg, var(--azul-espiritual), #000);
+      color: var(--branco);
+      padding: 2rem;
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    footer p {
+      margin: 0.5rem 0;
+    }
+
+    footer i {
+      margin: 0 5px;
+      color: var(--dourado-destaque);
+    }
+
+    /* Efeitos de animação */
+.parallax {
+    transition: transform 0.3s ease-out;
+}
+
+.animar-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animar-scroll.aparecer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Transição entre páginas */
+body {
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+    @media (max-width: 768px) {
+      .menu-hamburguer { display: flex; }
+      .dp-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: linear-gradient(180deg, var(--azul-espiritual), #000);
+        width: 100%;
+        flex-direction: column;
+      }
+      .dp-menu.ativo { display: flex; }
+      .dp-menu ul { flex-direction: column; padding: 1rem; }
+      .dp-menu a { padding: 0.8rem; display: block; }
+      
+      main {
+        padding: 1rem;
+      }
+      
+      .bloco {
+        padding: 1.5rem;
+      }
+    }

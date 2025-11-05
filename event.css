@@ -1,0 +1,344 @@
+:root {
+    --oxossi-green: #2e8b57;
+    --logun-blue: #1e6f8c;
+    --oya-red: #8b0000;
+    --oxum-gold: #daa520;
+    --white: #f8f8f8;
+    --black: #1a1a1a;
+    --text-color: #333;
+    --fundo-claro: var(--white);
+    --branco: var(--white);
+    --texto-principal: var(--text-color);
+    --texto-secundario: #424242;
+    --verde-orixa: var(--oxossi-green);
+    --azul-orixa: var(--logun-blue);
+    --vermelho-orixa: var(--oya-red);
+    --dourado-orixa: var(--oxum-gold);
+    --dourado-destaque: var(--oxum-gold);
+    --marrom-terroso: var(--oxossi-green);
+    --azul-espiritual: var(--logun-blue);
+    --hover-vibrante: var(--oxossi-green);
+    --sombra: rgba(0,0,0,0.08);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding-top: 80px;
+    background: var(--fundo-claro);
+    color: var(--texto-principal);
+}
+
+header {
+    background: linear-gradient(135deg, var(--azul-espiritual), var(--dourado-destaque));
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    color: var(--branco);
+    box-shadow: 0 2px 10px var(--sombra);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-container img {
+    height: 36px;
+    width: 36px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2.5px solid var(--dourado-destaque);
+    background: linear-gradient(135deg, #fffbe6 60%, #ffe066 100%);
+    box-shadow: 0 2px 10px #ffd70055, 0 0 0 4px #fffbe6;
+    margin-right: 10px;
+    padding: 3px;
+    position: relative;
+}
+.logo-container img::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 8px;
+    height: 8px;
+    background: #fffde7cc;
+    border-radius: 50%;
+    filter: blur(2px);
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+.menu-hamburguer {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-hamburguer span {
+    width: 30px;
+    height: 3px;
+    background: var(--branco);
+    border-radius: 2px;
+    transition: 0.3s;
+}
+
+.dp-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.dp-menu a {
+    text-decoration: none;
+    color: var(--branco);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.dp-menu a:hover {
+    color: var(--dourado-destaque);
+}
+
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.evento-card {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    margin: 2rem 0;
+    background: var(--branco);
+    border-radius: 15px;
+    box-shadow: 0 5px 15px var(--sombra);
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 0.8s;
+    min-height: 320px;
+    border: 1px solid rgba(0,0,0,0.08);
+}
+
+.evento-card.animar {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.evento-imagem-container {
+    position: relative;
+    width: 320px;
+    min-width: 260px;
+    overflow: hidden;
+}
+
+.evento-imagem {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.btn-banner {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 2;
+    background: var(--dourado-destaque);
+    color: var(--texto-principal);
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-banner:hover {
+    background: var(--hover-vibrante);
+    color: var(--branco);
+    transform: translateY(-2px);
+}
+
+.evento-info {
+    padding: 2rem;
+    color: var(--texto-principal);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+}
+
+.evento-info h2 {
+    color: var(--azul-espiritual);
+    margin-top: 0;
+    font-family: 'Merriweather', serif;
+}
+
+.evento-info p {
+    color: var(--texto-secundario);
+    margin-bottom: 1.5rem;
+}
+
+.evento-detalhes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.detalhe-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.detalhe-item i {
+    color: var(--dourado-orixa);
+    font-size: 1.2rem;
+}
+
+.detalhe-item span {
+    font-weight: 600;
+    color: var(--marrom-terroso);
+}
+
+footer {
+    background: linear-gradient(135deg, var(--azul-espiritual), var(--dourado-destaque));
+    color: var(--branco);
+    padding: 2rem;
+    text-align: center;
+    margin-top: 3rem;
+}
+
+footer p {
+    margin: 0.5rem 0;
+}
+
+footer i {
+    margin: 0 5px;
+    color: var(--dourado-destaque);
+}
+
+/* Efeitos de animação */
+.parallax {
+    transition: transform 0.3s ease-out;
+}
+
+.animar-scroll {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.animar-scroll.aparecer {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Transição entre páginas */
+body {
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* Responsivo para telas pequenas */
+@media (max-width: 768px) {
+    .logo-container h1 {
+        font-size: 1.2rem;
+        max-width: 160px;
+    }
+    
+    .menu-hamburguer { 
+        display: flex; 
+        padding: 0.5rem;
+    }
+    
+    .dp-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: linear-gradient(180deg, var(--azul-espiritual), var(--dourado-destaque));
+        width: 100%;
+        flex-direction: column;
+    }
+    
+    .dp-menu.ativo { 
+        display: flex; 
+    }
+    
+    .dp-menu ul { 
+        flex-direction: column; 
+        padding: 1rem; 
+    }
+    
+    .dp-menu a { 
+        padding: 0.8rem; 
+        display: block; 
+    }
+    
+    main {
+        padding: 1rem;
+    }
+    
+    .evento-card {
+        flex-direction: column;
+        margin: 1.5rem 0;
+    }
+    
+    .evento-imagem-container {
+        width: 100%;
+        min-width: unset;
+        height: 220px;
+    }
+    
+    .evento-info {
+        padding: 1.5rem;
+    }
+    
+    .evento-detalhes {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-container h1 {
+        font-size: 1rem;
+        max-width: 120px;
+    }
+    
+    header {
+        padding: 1rem;
+    }
+    
+    .menu-hamburguer span {
+        background-color: var(--dourado-destaque);
+    }
+    
+    .menu-hamburguer.ativo span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+    }
+    
+    .menu-hamburguer.ativo span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .menu-hamburguer.ativo span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);
+    }
+}
